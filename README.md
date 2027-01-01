@@ -52,28 +52,28 @@ The global Zero Trust security and SASE/SSE partner ecosystem market is estimate
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   **Self-hosted Tailscale control server**—enables a WireGuard mesh with ACLs without Tailscale's hosted coordination plane. **Best for**: teams wanting Tailscale-compatible mesh networking on their own infrastructure.
 
-- **[Keycloak (XAA ecosystem)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (XAA ecosystem)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   **Open-source identity and access management**—appears in the Okta XAA ecosystem as an identity infrastructure partner. **Best for**: teams wanting an open-source IdP that participates in the XAA protocol—accepting that XAA support may be emerging.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   **Open-source authentication and authorization server** with FIDO2 WebAuthn and OpenID Connect—companion for reverse proxies like Traefik and Caddy. **Best for**: teams building a self-hosted zero-trust stack around existing proxies.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   **Open-source identity-aware access plane** for SSH, Kubernetes, databases, and internal web apps using short-lived certificates instead of static keys. **Best for**: platform teams unifying infrastructure access under cryptographic identity.
 
-- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   **Open-source zero-trust networking platform** combining WireGuard peer-to-peer mesh with SSO identity providers and granular network ACLs. **Best for**: teams wanting a self-hosted, identity-driven overlay network.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   **Identity-aware reverse proxy** providing clientless access to internal web apps with per-request authorization against OIDC/SAML. **Best for**: teams wanting zero-trust access to HTTP applications without a full commercial SASE platform.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   **Open-source zero-trust networking fabric** (Apache 2.0)—the foundational layer that partner overlays build on. **Identity for everything**: cryptographic identity for users, services, devices, and non-human workloads—**not IP-based**. **No VPNs or open ports**: connections route through the overlay; no inbound firewall rules, no exposed ports. **Three deployment models**: Network Access (edge router), Host Access (tunneler), Embedded SDK (app holds its own identity). **Best for**: teams wanting a fully self-hosted zero-trust fabric—accepting that you operate the controller, routers, and identity management yourself.
 
-- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
   **Open-source workload identity and attestation framework**—issues short-lived cryptographic SVIDs to workloads across heterogeneous clouds and clusters. **Best for**: organizations standardizing workload-to-workload identity across multi-cloud environments.
 
 - **[Agora](https://pkg.go.dev/module/agora)**  
