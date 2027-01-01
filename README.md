@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Partner-Ecosystem
 
-# Top Zero Trust Partner Ecosystem
+## Top Zero Trust Partner Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Identity Alliances, AI Security Coalitions & Self-Hosted Partner Integrations*  
