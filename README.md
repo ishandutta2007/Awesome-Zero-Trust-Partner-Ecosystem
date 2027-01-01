@@ -1,9 +1,17 @@
-# Awesome-Zero-Trust-Partner-Ecosystem
+![Awesome Zero Trust Partner Ecosystem Banner](assets/banner.svg)
 
-## Top Zero Trust Partner Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Identity Alliances, AI Security Coalitions & Self-Hosted Partner Integrations*  
+# 🛡️ Awesome Zero Trust Partner Ecosystem
+
+## 🌐 Top Zero Trust Partner Ecosystem, AI Security Alliances & SASE Integrations
+
+**Curated List of Enterprise SaaS Platforms & Open-Source Zero Trust GitHub Projects**  
+*Focused on Identity Alliances, AI Security Coalitions, SASE/SSE Coexistence & Self-Hosted Partner Integrations*  
 **Last updated: March 2026**
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for the **Zero Trust Partner Ecosystem**. These are the alliances, marketplaces, and open protocols that connect identity providers, endpoint agents, cloud platforms, and security tools—so a policy decision made in one system can drive enforcement in another, and an AI agent can act on a user's behalf without static credentials or consent fatigue.
@@ -14,67 +22,69 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Zscaler Project AI-Guardian](https://www.zscaler.com/)**  
-  **Technology alliance for securing enterprise AI**—expands the Zero Trust Exchange and AI Protect portfolio to interoperate with leading AI, cloud, and infrastructure technologies . **Technology alliance partners**: **AWS, CoreWeave, Databricks, Deep Cogito, Equinix, Glean, Google Cloud, OpenAI, Saviynt**, plus GSIs Coforge and NTT DATA . **Founding GSI partners**: Cognizant, EY, HCLTech, Infosys, TCS, Wipro . **What partners do**: enrich and act on signals from the **AI Access Graph** (maps how identities, applications, agents, and data connect to AI services) and AI attack surface/risk modeling—insight from one platform drives enforcement in another . **Enforcement model**: every interaction is brokered through the Zero Trust Exchange—policy applied inline and in real time, access verified continuously, data inspected as it moves . **Best for**: enterprises wanting a consistent AI control plane without stitching together point products—accepting that Zscaler is the broker and partners are the signal enrichers.
+The global Zero Trust security and SASE/SSE partner ecosystem market is estimated at **$38B–$45B+**, growing rapidly as enterprises adopt AI agents and workload-to-workload identity. The sector is **moderately fragmented**: hyperscalers and major security platforms (Microsoft, Google, AWS, Broadcom/VMware, Cisco/Splunk) anchor commercial alliances, while specialized identity and AI-security vendors (ServiceNow, CrowdStrike, Zscaler, Okta, SentinelOne) compete through curated partner ecosystems and open protocols.
 
-- **[Okta Cross App Access (XAA)](https://www.okta.com/)**  
-  **Open identity protocol for agent-to-agent access**—centralizes authorization in the identity provider, eliminating static API credentials and repetitive consent prompts across cross-app AI workflows . **Built on**: IETF's **Identity Assertion JWT Authorization Grant (ID-JAG)**, extended to **MCP servers** through enterprise-managed authorization . **How it works**: user signs in at IdP → client gets ID Token or SAML assertion → client exchanges it for an **ID-JAG** (short-lived signed JWT for one Resource Authorization Server) → client exchanges ID-JAG for an access token → calls the API . **Ecosystem**: Slackbot, Zoom, and Glean now operate as **XAA client apps** (native AI agents can request data and trigger actions across Okta-connected tools on a user's behalf); new resource apps include AWS MCP Server, Dropbox, HubSpot, monday.com, PagerDuty, Rubrik, ZoomInfo . **Identity infrastructure partners**: Aembit, LiteLLM, Gumloop, TrueFoundry, Bloom, ClearVector, Kindo . **Best for**: enterprises wanting to treat AI agents as first-class workload principals in their existing IdP—accepting that XAA is an emerging protocol with pre-release implementations.
+## ☁️ SaaS/Hosted Platforms
 
-- **[CrowdStrike AI Partner Specialization](https://www.crowdstrike.com/)**  
-  **Partner program for the agentic era**—within the CrowdStrike Accelerate Partner Program, gives partners four paths: **Resell** (Falcon Flex), **Manage** (managed services), **Build** (Charlotte AI AgentWorks, Falcon Foundry), and **Deliver** (agentic AI transformation) . **Verified Agent certification**: validates partner-built AI agents against CrowdStrike requirements before they are offered through the CrowdStrike Marketplace . **Partners**: Anthropic, Cognizant, CLEAR . **Best for**: partners wanting to build, resell, or deliver AI security practices on the Falcon platform—accepting that CrowdStrike is the platform and partners are the service layer.
+| Platform | Description & Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Google BeyondCorp Alliance](https://cloud.google.com/)** | **Partner ecosystem for zero-trust integration**—BeyondCorp Enterprise with Chrome-native agentless access and signal sharing from Check Point, CrowdStrike, Jamf, Okta, and Palo Alto. Best for Chrome-native zero-trust access. | Starts at $6/user/mo (Chrome Enterprise Premium) | 30-day free trial for Google Workspace / Cloud Identity customers | ~$350B+ annual rev (Alphabet) |
+| **[Microsoft SASE Partner Ecosystem](https://learn.microsoft.com/)** | **Four partner categories for Entra Internet/Private Access**—supports integration, coexistence, SD-WAN connectivity (Versa), and template routing (Arista). Best for blending Microsoft SSE with existing network investments. | Starts at $5/user/mo (Entra Internet Access) | 90-day free trial via Microsoft Entra Suite / E5 trial | ~$245B+ annual rev (Microsoft) |
+| **[AWS VPC SSE Connect (with Versa)](https://aws.amazon.com/)** | **Marketplace-style SSE deployment from AWS Console**—connects VPCs to Versa SSE Gateways for ZTNA, SWG, CASB, and DLP with AWS billing. Best for AWS customers wanting SSE for VPC apps without leaving AWS procurement. | Starts at ~$7/user/mo (via AWS Marketplace) | 30-day free trial via AWS Marketplace (AWS infrastructure charges apply) | ~$100B+ ARR (AWS) |
+| **[Splunk Partner Ecosystem (Kestra integration)](https://www.splunk.com/)** | **Detection-to-response integration**—certified Add-on for Splunk triggers Kestra flows with alert context, CSV results, human approvals, and ServiceNow tickets. Best for Splunk teams wanting automated, governed response. | Starts at $150/GB/day (Splunk Cloud) / $65/mo (Kestra Cloud) | 14-day free trial (Splunk Cloud, 5 GB/day) + Kestra Open Source (Apache 2.0) | ~$53B+ annual rev (Cisco / Splunk) |
+| **[VMware Technology Alliance Program](https://www.broadcom.com/)** | **Partner ecosystem for private AI on VMware Cloud Foundation**—validates accelerators (NVIDIA, AMD), MLOps (Kubeflow, ClearML), models (Hugging Face), and SIs. Best for private AI on VMware infrastructure. | Starts at $350/core/yr (VMware Cloud Foundation) | 60-day evaluation license for vSphere and VCF components | ~$51B+ annual rev (Broadcom) |
+| **[ServiceNow Control Tower Alliance](https://www.servicenow.com/)** | **Ecosystem for governing enterprise AI**—founding members include Anthropic, AWS, Cisco, NVIDIA, Okta, OpenAI, and Stripe for AI asset discovery, agent identity, and cost controls. Best for curated, pre-tested AI governance. | Starts at ~$100/user/mo (ITSM Standard) | Free Personal Developer Instance (PDI) for non-production testing | ~$11B+ annual rev |
+| **[CrowdStrike AI Partner Specialization](https://www.crowdstrike.com/)** | **Partner program for the agentic era**—within CrowdStrike Accelerate, offering Resell, Manage, Build (Charlotte AI AgentWorks), and Deliver paths with Verified Agent certification. Best for building or delivering AI security on Falcon. | Starts at $59.99/device/yr (Falcon Go) | 15-day free trial of Falcon Prevent & Falcon Insight, no CC required | ~$4B+ ARR |
+| **[Okta Cross App Access (XAA)](https://www.okta.com/)** | **Open identity protocol for agent-to-agent access**—built on IETF ID-JAG and extended to MCP servers, with Slackbot, Zoom, Glean, and AWS MCP Server integrations. Best for treating AI agents as first-class workload principals. | Starts at $2/user/mo (Workforce Identity) | Free developer edition up to 100 monthly active users (MAUs) | ~$2.6B+ annual rev |
+| **[Zscaler Project AI-Guardian](https://www.zscaler.com/)** | **Technology alliance for securing enterprise AI**—expands Zero Trust Exchange and AI Protect to interoperate with AWS, Google Cloud, OpenAI, Databricks, CoreWeave, and GSIs. Best for enterprises wanting a consistent AI control plane. | Starts at ~$5/user/mo (Zscaler Internet Access Business) | 30-day guided evaluation / PoC trial for enterprise teams | ~$2.5B+ ARR |
+| **[SentinelOne PartnerOne (AI Security Services)](https://www.sentinelone.com/)** | **Partner-led AI Security and Autonomous SOC practices**—certifications, Authorized Deployment Partner Program, and Singularity ADR early access with LevelBlue, GuidePoint, and WWT. Best for VARs and MSSPs building AI security practices. | Starts at $69.99/endpoint/yr (Singularity Core) | 14-day guided Singularity platform trial for qualified organizations | ~$820M+ ARR |
 
-- **[ServiceNow Control Tower Alliance](https://www.servicenow.com/)**  
-  **Ecosystem for governing enterprise AI**—works alongside ServiceNow Store and Workflow Data Network Partner Passport programs . **Founding members**: **Anthropic, AWS, Cisco, HiddenLayer, Kong, NVIDIA, Okta, OpenAI, Stripe, WitnessAI, Zenity** . **Three collaboration models**: **Build together** (differentiated solutions on Super Intelligence Control Tower), **Deliver with governance** (pre-integrated, certified solutions with shared agent identity/safety standards), **Sell and lead together** (ServiceNow sells and supports globally) . **What it governs**: AI asset discovery, security findings, agent identity, usage analytics, and cost controls—Cisco AI Defense brings asset visibility and findings, Okta's kill switch blocks rogue agent token requests, WitnessAI routes prompts by behavioral intent, Zenity protects agent lifecycle . **Best for**: enterprises wanting curated, pre-tested AI governance solutions—accepting that ServiceNow is the control plane and partners are the enforcement and visibility layers.
+## 🔓 Open-Source GitHub Projects
 
-- **[Microsoft SASE Partner Ecosystem](https://learn.microsoft.com/)**  
-  **Four partner categories for Entra Internet Access and Entra Private Access**—**partner integration** (deeply embedded capabilities inside Microsoft's SASE), **partner coexistence** (side-by-side deployment guides for directing traffic to Microsoft or partner solutions), **partner connectivity** (SD-WAN interoperability), and **partner service** (implementation services) . **Coexistence partners**: direct Microsoft traffic, internet traffic, or private network traffic to either Microsoft or the partner based on network needs . **Automated SD-WAN integrations**: **Versa Networks** (Versa Secure SD-WAN natively integrates with Entra for unified, automated SASE) . **Template-based integrations**: **Arista Networks** (CloudVision Pathfinder routes traffic to Microsoft's SASE for inspection) . **Best for**: organizations wanting to blend Microsoft's identity-centric SSE with existing network and security investments—accepting that coexistence requires explicit traffic-direction configuration.
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+  **Self-hosted Tailscale control server**—enables a WireGuard mesh with ACLs without Tailscale's hosted coordination plane. **Best for**: teams wanting Tailscale-compatible mesh networking on their own infrastructure.
 
-- **[AWS VPC SSE Connect (with Versa)](https://aws.amazon.com/)**  
-  **Marketplace-style SSE deployment from the AWS Console**—**Versa SSE** is a launch partner; customers enable it from the AWS Management Console, and **SSE Connect Gateway** automatically connects VPCs to Versa SSE Gateways . **Billing**: through the AWS account; **"Deployed on AWS"** badge; AWS credits may apply . **What it protects**: **ZTNA** gives employees and contractors access to specific private applications based on identity and device posture—without network-level VPC access; **SWG, CASB, DLP, and advanced threat protection** cover user and AWS workload internet/SaaS activity . **Traffic stays on AWS network**—inspected in AWS . **Best for**: AWS customers wanting SSE security for VPC-hosted applications without leaving the AWS procurement and billing model—accepting that it is a launch-partner integration, not a native AWS service.
+- **[Keycloak (XAA ecosystem)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  **Open-source identity and access management**—appears in the Okta XAA ecosystem as an identity infrastructure partner. **Best for**: teams wanting an open-source IdP that participates in the XAA protocol—accepting that XAA support may be emerging.
 
-- **[Google BeyondCorp Alliance](https://cloud.google.com/)**  
-  **Partner ecosystem for zero-trust integration**—**BeyondCorp Enterprise** replaces BeyondCorp Remote Access as the full zero-trust product, with agentless support through Chrome Browser . **Alliance partners**: **Check Point, Citrix, CrowdStrike, Jamf, Lookout, Palo Alto Networks, Symantec, Tanium, VMware** . **What partners do**: integrate zero-trust protection with existing network and endpoint security tools—signal sharing and enforcement across Google's global network (144 edge locations in 200+ countries) and partner agents . **Best for**: organizations wanting Chrome-native zero-trust access integrated with their existing endpoint and network security vendors—accepting that Google is the access broker and partners provide device/endpoint signals.
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+  **Open-source authentication and authorization server** with FIDO2 WebAuthn and OpenID Connect—companion for reverse proxies like Traefik and Caddy. **Best for**: teams building a self-hosted zero-trust stack around existing proxies.
 
-- **[SentinelOne PartnerOne (AI Security Services)](https://www.sentinelone.com/)**  
-  **Partner-led AI Security and Autonomous SOC practices**—expands PartnerOne with **certifications** (Prompt Security Implementation Engineer, Endpoint & Identity Implementation Engineer, ASOC Implementation), **Authorized Deployment Partner Program**, and early access to **Singularity Agentic Detection and Response (ADR)** . **Launch partners**: **LevelBlue** (MSSP launch partner), **GuidePoint Security**, **World Wide Technology (WWT)** . **What partners deliver**: implementation, customization, administration, and ongoing professional/managed services for SentinelOne's AI Security and ASOC portfolio . **Best for**: VARs and MSSPs wanting a certified path to build AI security practices—accepting that SentinelOne is the platform and partners own the service layer.
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  **Open-source identity-aware access plane** for SSH, Kubernetes, databases, and internal web apps using short-lived certificates instead of static keys. **Best for**: platform teams unifying infrastructure access under cryptographic identity.
 
-- **[VMware Technology Alliance Program](https://www.broadcom.com/)**  
-  **Partner ecosystem for private AI on VMware Cloud Foundation**—accelerators (NVIDIA, AMD, Intel, Dell, HPE, Lenovo, Supermicro), AI/ML operations and tooling (NVIDIA Run:ai, Domino Data Lab, Kubeflow, ClearML), models and services (Hugging Face, Vectara), systems integrators (WWT, SHI, ITQ, Xtravirt, DKube, evoila), and supported solutions (Linux Foundation MCP, LlamaIndex, PyTorch, LangChain, vLLM, UbiOps, Solo.io, Eve Security, TrueFoundry) . **Best for**: organizations building private AI on VMware infrastructure wanting a validated partner stack—accepting that Broadcom's ecosystem is infrastructure-first, not security-first.
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+  **Open-source zero-trust networking platform** combining WireGuard peer-to-peer mesh with SSO identity providers and granular network ACLs. **Best for**: teams wanting a self-hosted, identity-driven overlay network.
 
-- **[Splunk Partner Ecosystem (Kestra integration)](https://www.splunk.com/)**  
-  **Detection-to-response integration**—Kestra is a certified Splunk partner with an **Add-on for Splunk** live on Splunkbase for Enterprise and Cloud Platform . **What it does**: a Splunk alert triggers a Kestra flow directly—alert context (search name, ID, app, owner, trigger time, results link), mapped result fields (via Splunk tokens), and full search results as CSV arrive as typed inputs . **Governed response**: the flow can disable an account, open a ServiceNow incident, wait for human approval, and send the outcome back to Splunk—every run has an owner, an approval where needed, and an audit trail . **Best for**: teams already on Splunk wanting automated, governed response—accepting that Kestra is the automation layer and Splunk is the detection layer.
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+  **Identity-aware reverse proxy** providing clientless access to internal web apps with per-request authorization against OIDC/SAML. **Best for**: teams wanting zero-trust access to HTTP applications without a full commercial SASE platform.
 
-## Open-Source GitHub Projects
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+  **Open-source zero-trust networking fabric** (Apache 2.0)—the foundational layer that partner overlays build on. **Identity for everything**: cryptographic identity for users, services, devices, and non-human workloads—**not IP-based**. **No VPNs or open ports**: connections route through the overlay; no inbound firewall rules, no exposed ports. **Three deployment models**: Network Access (edge router), Host Access (tunneler), Embedded SDK (app holds its own identity). **Best for**: teams wanting a fully self-hosted zero-trust fabric—accepting that you operate the controller, routers, and identity management yourself.
 
-- **[OpenZiti](https://github.com/openziti/ziti)**  
-  **Open-source zero-trust networking fabric** (Apache 2.0)—the foundational layer that partner overlays build on . **Identity for everything**: cryptographic identity for users, services, devices, and non-human workloads—**not IP-based** . **No VPNs or open ports**: connections route through the overlay; no inbound firewall rules, no exposed ports . **Three deployment models**: Network Access (edge router), Host Access (tunneler), Embedded SDK (app holds its own identity) . **Policy-driven access**: fine-grained, identity-based policies; access can be revoked in real time . **Best for**: teams wanting a fully self-hosted zero-trust fabric for brownfield and greenfield applications—accepting that you operate the controller, routers, and identity management yourself.
+- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+  **Open-source workload identity and attestation framework**—issues short-lived cryptographic SVIDs to workloads across heterogeneous clouds and clusters. **Best for**: organizations standardizing workload-to-workload identity across multi-cloud environments.
 
 - **[Agora](https://pkg.go.dev/module/agora)**  
-  **Native zero-trust overlay network for agent-to-agent communication** (Apache 2.0)—built on **OpenZiti** for Layer 0 fabric (cryptographic identity, mutual authentication, end-to-end encryption, dark-by-default connectivity) . **Layered architecture**: **Layer 1 (Network)**—organizations, accounts, environments, tunnels, tunnel grants, local network runtime; **Layer 2 (Collaboration)**—workgroups, catalog discovery, advertisements, sessions, contracts, envelopes . **A2A-compatible** at the protocol layer, but core value is the **governed network underneath**: secure connectivity, explicit policy boundaries, auditable collaboration primitives . **Status**: **pre-1.0**—Layer 1 minimum-working, Layer 2 MVP-complete; APIs may change . **Best for**: teams building agent-to-agent systems needing a governed, auditable network substrate—accepting pre-1.0 maturity and external PostgreSQL/OpenZiti dependencies.
+  **Native zero-trust overlay network for agent-to-agent communication** (Apache 2.0)—built on **OpenZiti** for Layer 0 fabric (cryptographic identity, mutual authentication, end-to-end encryption, dark-by-default connectivity). **Status**: **pre-1.0**—Layer 1 minimum-working, Layer 2 MVP-complete; APIs may change. **Best for**: teams building agent-to-agent systems needing a governed, auditable network substrate.
 
 - **[xaa (Rust crate)](https://crates.io/crates/xaa)**  
-  **Rust implementation of Cross App Access (XAA)**—implements all three roles as separate components: **client** (gets ID-JAG from IdP, then access token from Resource AS), **resource-as** (validates ID-JAG, decides access), **idp** (validates subject token, issues ID-JAG) . **Stateless**: does not keep state or start a server—your application supplies the HTTP client and replay store . **Supported subject tokens**: ID Token, SAML 2.0 assertion, refresh token . **ID-JAG validation**: type, signature, issuer trust, audience, client binding, lifetime, tenant, subject identifier, resource, and replay . **Grant decision**: builder that cannot grant more access than the ID-JAG permits . **Status**: **pre-release v0.1.0-alpha.1**—API may change; follows draft-ietf-oauth-identity-assertion-authz-grant-06 . **Best for**: Rust developers implementing XAA roles in their applications—accepting pre-release status and that the IETF draft is not final.
-
-- **[Keycloak (XAA ecosystem)](https://github.com/keycloak/keycloak)**  
-  **Open-source identity and access management**—appears in the Okta XAA ecosystem as an identity infrastructure partner . **Best for**: teams wanting an open-source IdP that participates in the XAA protocol—accepting that XAA support may be emerging.
-
-### Additional Strong Open-Source Options
-
-- **Pomerium** — Identity-aware reverse proxy providing clientless access to internal web apps—per-request authorization against OIDC/SAML. **Best for**: teams wanting zero-trust access to HTTP applications without a full commercial SASE platform.
-- **Authelia** — Open-source authentication and authorization server with FIDO2 WebAuthn and OpenID Connect—companion for reverse proxies like Traefik and Caddy. **Best for**: teams building a self-hosted zero-trust stack around existing proxies.
-- **Headscale** — Self-hosted implementation of the Tailscale control server—enables WireGuard mesh with ACLs without Tailscale's hosted coordination plane. **Best for**: teams wanting Tailscale-compatible mesh networking on their own infrastructure.
+  **Rust implementation of Cross App Access (XAA)**—implements **client**, **resource-as**, and **idp** roles as stateless components following `draft-ietf-oauth-identity-assertion-authz-grant-06`. **Status**: **pre-release v0.1.0-alpha.1**. **Best for**: Rust developers implementing XAA roles in their applications.
 
 **Frameworks for building custom systems**: For **a fully self-hosted zero-trust fabric with cryptographic identity for every participant**, **OpenZiti** provides dark-by-default connectivity, three deployment models, and real-time policy revocation—all under Apache 2.0 . For **agent-to-agent communication over a governed network**, **Agora** layers organizations, tunnels, workgroups, and contracts on top of OpenZiti—accepting pre-1.0 maturity . For **implementing Cross App Access roles in Rust**, the **xaa crate** provides client, resource-as, and idp components—accepting pre-release status and that the IETF draft is not final . For **an open-source IdP participating in XAA**, **Keycloak** appears in the Okta XAA ecosystem . **No open-source project matches Zscaler's Project AI-Guardian alliance** (AWS, Google Cloud, OpenAI, Databricks, CoreWeave as signal-enriching partners) or **ServiceNow's Control Tower Alliance** (Anthropic, Cisco, NVIDIA, Okta, Stripe as founding members)—those are commercial coalitions with pre-validated integrations and joint go-to-market .
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -83,7 +93,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Partner ecosystems vs. open protocols are distinct**: **Zscaler Project AI-Guardian**, **CrowdStrike AI Partner Specialization**, **ServiceNow Control Tower Alliance**, **Microsoft SASE Partner Ecosystem**, **Google BeyondCorp Alliance**, **SentinelOne PartnerOne**, **VMware Technology Alliance Program**, and **Splunk Partner Ecosystem** are **commercial alliances**—they curate partners, pre-validate integrations, and offer joint go-to-market . **Cross App Access (XAA)** is an **open identity protocol**—the `xaa` crate implements it, and Keycloak participates in it . **OpenZiti** and **Agora** are **open-source overlays**—they provide the fabric that partner integrations can build on . These solve different problems and are often combined.
@@ -95,6 +105,16 @@ Star the repo if you find it useful!
 - **AWS VPC SSE Connect is a launch-partner integration, not a native AWS service**: **Versa SSE** is a launch partner—customers enable it from the AWS Console, billing goes through AWS, and traffic stays on the AWS network . It is "Deployed on AWS" badged—verify current partner availability and regional support before planning.
 
 ---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Zero-Trust-Partner-Ecosystem&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Zero-Trust-Partner-Ecosystem&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring the **Awesome Zero Trust Partner Ecosystem**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** the repository with your security and platform engineering teams.
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 **Made for security architects, partner engineers, and platform teams evaluating Zero Trust partner ecosystems and open identity protocols.**  
 Let's make partner ecosystem choices more open, protocol-aware, and honestly scoped.
